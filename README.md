@@ -1,0 +1,1 @@
+# intel_gpu_ai_skills_hands_on
