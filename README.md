@@ -5,8 +5,8 @@ Step 1:
 連上forticlient vpn
 
 Step 2:
-ssh -L 8443:localhost:443 smc@172.16.20.54  (B200) 123456
-ssh -L 8443:localhost:443 smci@172.16.20.29  (B70) Super123
+ssh -L 8443:localhost:443 smc@172.16.20.54  (B200) Super123
+ssh -L 8443:localhost:443 smci@172.16.20.29  (B70) 123456
 
 Step 3: 
 開啟以下jupyter notebook url
