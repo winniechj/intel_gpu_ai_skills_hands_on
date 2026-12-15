@@ -20,14 +20,17 @@ https://github.com/intel-ai-tce/optimization-zone/blob/IAXL/software/vllm/intel-
 If you are under SMC VPN, you can play with this notebook directly.
 
 8 notebooks:
-http://172.16.20.54:8881/lab?token=42f8d3e77e36e40a3bf58887636b48efd0733249ca1a910d
-http://172.16.20.548882/lab?token=80d235c52b7789167fc86f05f5d52ec7938383fee77ecb70
-http://172.16.20.54:8883/lab?token=3642ad03f3e3c5b791b2e3affe4cf34e844383ebc1a19c68
-http://172.16.20.54:8884/lab?token=313f71c66a4611a45e21fe0037cc37b3432726c5c7c3203c
-http://172.16.20.54:8885/lab?token=e95258664434ec6bf0681d84a176af3cc253fb06aaf086c0
-http://172.16.20.54:8886/lab?token=fcb7faf2c95ec7d999ef9ea2bc1c4cbb21ce28796a3fdf6c
-http://172.16.20.54:8887/lab?token=ca71f3d53e4e4a6dbb2745d8c04bff0fba1b2614cebfbd19
-http://172.16.20.54:8888/lab?token=01002be4df47f7466a3d51f58299e2c00a3cb85ccb7662f7
+
+http://172.16.20.54:8881/lab?token=929e74c132f194b8ad279f9cda735446119ee557304321b7
+http://172.16.20.54:8882/lab?token=309b32ea4a4272b98fef80134f14a6d185955ac41c59b19c
+http://172.16.20.54:8883/lab?token=32fcb6b9d9a21a320704a309b99ca1fdf63415235c228d6f
+http://172.16.20.54:8884/lab?token=cf39fdf9b1e59cea55eece4e34a31bcb9b5d8972b3eeff0e
+http://172.16.20.54:8885/lab?token=efd70590aec0814bd8ac1fc47df10f8b17351d10c2ba9e0b
+http://172.16.20.54:8886/lab?token=6ea0f37cc249062a05ba3be60daf54ac1aca6fcc7f808abc
+http://172.16.20.54:8887/lab?token=97bc058cf2fd11fdd51887c20e2752a26b016c7a7b2c68a0
+http://172.16.20.54:8888/lab?token=8dd9a6de8ccefe7905ff79c0769b816517e5e52c744e3a59
+
+
 
 
 2. LLM Inference & Hands-on Lab with Intel AMX
