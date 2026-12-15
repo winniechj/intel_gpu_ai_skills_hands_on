@@ -20,13 +20,13 @@ http://172.16.20.54:8886/lab?token=6ea0f37cc249062a05ba3be60daf54ac1aca6fcc7f808
 http://172.16.20.54:8887/lab?token=97bc058cf2fd11fdd51887c20e2752a26b016c7a7b2c68a0
 http://172.16.20.54:8888/lab?token=8dd9a6de8ccefe7905ff79c0769b816517e5e52c744e3a59
 
-2. LLM Inference & Hands-on Lab with Intel AMX
+2.LLM Inference & Hands-on Lab with Intel AMX
 Here are running notebook for trial.
 GNR: http://ec2-35-92-131-70.us-west-2.compute.amazonaws.com:65535/lab?token=17b4c20ea1d07f64082923ce0ce3d5dbbb4e704b485a89a9
 Turin : http://ec2-35-165-53-93.us-west-2.compute.amazonaws.com:65535/lab?token=97120019e6ad54d89cfb97659d0b6e2b1508905b90009752
 
 
-3. GPU Solution - Intel GPU AI skill - 172.16.20.29  (B70)
+3.GPU Solution - Intel GPU AI skill - 172.16.20.29  (B70)
 講義桌面: intel_gpu_script.html
 請至terminal操作: ssh smci@172.16.20.29
 123456
